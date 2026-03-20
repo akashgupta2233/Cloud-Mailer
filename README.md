@@ -12,6 +12,20 @@ This project is designed to:
 - run on a schedule using CloudWatch Events / EventBridge
 - manage infrastructure with Terraform
 
+## Architecture
+
+The infrastructure for Cloud-Mailer is defined inside the `architecture/` folder using Terraform.
+
+<img width="368" height="333" alt="image" src="https://github.com/user-attachments/assets/1bff47d1-cca3-4fb3-9422-ccd0ba2bc456" />
+
+
+The architecture includes:
+
+- an S3 bucket for templates and contacts
+- an IAM role and policy for Lambda
+- a Lambda function for reading files from S3 and sending emails through SES
+- a scheduled trigger using CloudWatch Events / EventBridge
+
 ## Repository Structure
 
 ```text
